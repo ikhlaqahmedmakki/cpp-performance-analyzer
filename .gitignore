@@ -1,0 +1,8 @@
+data/
+bin/
+__pycache__/
+.venv/
+reports/
+w64devkit_extracted/
+w64devkit_v19/
+*.exe
